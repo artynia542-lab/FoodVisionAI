@@ -1,0 +1,26 @@
+{
+  "yolo_classes": [
+    "hamburger",
+    "pizza",
+    "sandwiches",
+    "croquette",
+    "sausage",
+    "fried_chicken",
+    "hot_dog",
+    "french_fries"
+  ],
+  "cnn_classes": [
+    "croquette",
+    "french_fries",
+    "fried_chicken",
+    "hamburger",
+    "hot_dog",
+    "pizza",
+    "sandwiches",
+    "sausage"
+  ],
+  "cnn_architecture": "MobileNetV3-Small",
+  "yolo_architecture": "YOLO11n",
+  "cnn_input_size": 224,
+  "yolo_input_size": 640
+}
